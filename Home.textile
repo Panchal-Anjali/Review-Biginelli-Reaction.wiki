@@ -1,0 +1,32 @@
+BIGINELLI REACTION: AN OVERVIEW
+
+**ABSTRACT**
+
+Biginelli reaction is an acid-catalyzed one-pot synthesis of 3,4-dihydropyrimidin-2(1H)-ones (DHPMs) using aldehyde, active methylene compound and (thio)urea as starting material and in the presence of certain ionic catalysts such as 1-n-butyl-3-methylimidazolium tetrafluoroborate (BMImBF4) or hexafluorophosphorate (BMImPF6) as catalysts under solvent-free and neutral conditions. DHPMs are considered as vital biological scaffolds due to their involvement in various medicinal activities. This present report covers the summary of recent progress in designing and developing Biginelli reaction strategies particularly the greener strategies with higher yields, short times and simple workup.
+
+**INTRODUCTION**
+
+Multicomponent reactions (MCRs) contain an aggregate of three or extra reactants in a single vessel to produce a final product with features of all the reactant components. Biginelli reaction is the well known reaction among the multi-component reaction1. It produced 3,4-dihydropyrimidin-2(1H)-ones/thiones that have valuable biological activities and were developed by Pietro Biginelli in 1893. Biginelli reactions, and in general one pot multicomponent reactions, are a valid tool to build complex molecules with simplicity and brevity. In fact, they allow the formation of target products to occur in a single operation from three or more reactants, with high atom-economy, bond-forming efficiency, compatibility with green solvents, and under mild conditions. For these reasons, they may be well classified as sustainable and eco-compatible methodologies2.
+ Dihydropyrimidinones are taken into consideration as essential organic scaffolds because of their involvement in diverse medicinal activities. As an end result of the huge usage of various Biginelli adducts in various fields the chemistry of the Biginelli motifs has been explored in drug discovery. The classical model of Biginelli reaction involves the acid-catalyzed, three-component reaction between benzaldehyde; ethyl acetoacetate (EAA), and urea in ethanol at reflux condition inciting the formation of Biginelli adduct2.(Scheme-1)
+
+DHPMs had been seen to flaunt a huge spectrum of biological activities including antimalarial, antileishmanial, antitubercular, antiviral, antidiabetic, antiproliferative, anticancer, calcium channel inhibition, antioxidant, antimicrobial, antitumour, anti-inflammatory, antihypertensive, antineoplastic activities, etc2. A number of functionalized DHPMs have been found to be potent calcium channel blockers, anti-HIV agents3
+ 	
+* **Advancements in Classical Biginelli Reaction.**
+
+In the classical Biginelli conditions, low yields and difficult isolation of the products are the main drawbacks because of the strongly acidic conditions, particularly when substituted aromatic or aliphatic aldehydes and thiourea were employed. Recently, Sandhu et al. reported a broad perspective over different catalysts employed for Biginelli reaction. A variety of catalysts claim enhancements in modified Biginelli reactions, involving Lewis acids, such as halides, triflates, and other salts of many metals, ionic liquids, biocatalysts, clays, minerals, alumina, silica, cyclodextrins, heteropolyacids, heteropolyanions, organocatalysts, polymers as catalysts, etc4
+Due to their important biological activities, several improved protocols have been reported. The numerous homogeneous catalysts, heterogeneous catalysts, ionic liquid liquids as a solvent or catalyst and immobilized IL over solid support are reported for this reaction. The recently published reviewed by Patil et al4 extensively summarized the research work especially on heterogeneous catalysts for Biginelli reaction and Panda et al summarized green perspective approach for Biginelli reaction including microwave, water and ethanol as solvents, solvent free conditions, ionic liquids which included development occurred before4 2012.
+
+*  **POSSIBLE MECHANISMS OF BIGINELLI REACTION**
+
+Pathway-1: Iminium route involves condensation between aldehyde and urea to give rise to an iminium intermediate, which undergoes a nucleophilic addition with B-keto ester leading to DHMP (Scheme-2)
+Pathway-2: Enamine route is based on condensation between urea and B-keto ester leading to a protonated enamine intermediate, which subsequwntly reacts with aldehyde to give rise to the DHMP
+Pathway-3: Knoevengel type reaction mechanism occurs between aldehyde and B-keto ester results in the formation of a carbenium ion intermediate, which reacts with urea to afford the DHMP.
+
+1. Ionic liquids catalyzed Biginelli reaction under solvent-free conditions
+
+Ionic liquids are the organic cations and inorganic or organic anions. They have unique properties such as non volatility, high thermal stability, ion pairing effect and can be recyclable. Ionic liquids showed good catalytic activity as a solvent and catalyst towards the synthesis of dihydropyrimidones/thiones in a very short reaction time. The ion pairing effect of ionic liquids not only improved the yield of product but stabilized the reaction intermediates in effective way5.
+J Peng and Y Deng discovered a new approach involves the use of room temperature ionic liquids based on 1-n-butyl-3-methylimidazolium tetrafluoroborate (BMImBF4) or hexafluorophosphorate (BMImPF6) as catalysts for the Biginelli condensation reaction under solvent-free conditions. 1-n-Butyl-3-methylimidazolium tetrafluoroborate (BMImBF4) and hexafluorophosphorate (BMImPF6) ionic liquids were respectively, synthesized according to the procedures reported in the ## previous literatures6.
+
+
+
+
